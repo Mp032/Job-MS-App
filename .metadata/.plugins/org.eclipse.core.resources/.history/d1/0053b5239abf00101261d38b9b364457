@@ -1,0 +1,13 @@
+package com.ms.companyms.allData;
+
+@Entity
+public class Company {
+
+	@Id
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
+	private Long companyId;
+	private String companyName;
+	private String companyDescription;
+	private Double companyRating;
+
+}

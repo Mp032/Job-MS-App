@@ -1,0 +1,11 @@
+package com.ms.companyms.allData;
+
+import org.springframework.stereotype.Repository;
+
+@Repository
+public interface CompanyRepository extends  {
+	
+	
+	
+
+}
